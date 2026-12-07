@@ -1,0 +1,6 @@
+{
+  "name": "Ôn Tập Toán Học Kì I - Lớp 5",
+  "description": "Trò chơi giáo dục ôn tập Toán học kì I cho học sinh tiểu học với phản hồi tức thì, âm thanh thông báo và trình bày lời giải khoa học.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
