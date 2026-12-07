@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-   base: '/pdf2word/',
+   base:'/pdf2word/',
     plugins: [
       react(),
       tailwindcss(),
